@@ -1,0 +1,48 @@
+{
+  "stagingDomain": "hrms-staging.yourcompany.com",
+  "productionDomain": "hrms.yourcompany.com",
+  "enforceStaging": true,
+
+  "baseUrls": {
+    "staging": "https://hrms-staging.yourcompany.com",
+    "production": "https://hrms.yourcompany.com"
+  },
+
+  "blockedDomains": [
+    "hrms.yourcompany.com",
+    "hrms-prod.yourcompany.com",
+    "hrms-live.yourcompany.com"
+  ],
+
+  "allowedDomains": [
+    "hrms-staging.yourcompany.com",
+    "hrms-uat.yourcompany.com",
+    "hrms-dev.yourcompany.com",
+    "localhost"
+  ],
+
+  "routes": {
+    "login": "/Account/Login",
+    "logout": "/Account/LogOff",
+    "dashboard": "/Home/Dashboard",
+    "employeeCreate": "/Employee/Create",
+    "employeeList": "/Employee/Index",
+    "leaveApply": "/Leave/Apply",
+    "leaveApproval": "/Leave/PendingApprovals",
+    "leaveBalance": "/Leave/Balance",
+    "payrollProcess": "/Payroll/Process",
+    "payrollPayslip": "/Payroll/PaySlip",
+    "attendanceMark": "/Attendance/Mark",
+    "attendanceBulk": "/Attendance/BulkUpload",
+    "attendanceRegularize": "/Attendance/Regularize",
+    "reports": "/Reports/Index"
+  },
+
+  "timeouts": {
+    "pageLoadMs": 30000,
+    "ajaxRequestMs": 15000,
+    "fileUploadMs": 60000,
+    "sessionTimeoutMinutes": 20,
+    "loginRedirectDetectionMs": 5000
+  }
+}

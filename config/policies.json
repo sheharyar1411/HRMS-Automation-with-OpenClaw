@@ -1,0 +1,190 @@
+{
+  "leavePolicies": {
+    "annual": {
+      "displayName": "Annual Leave",
+      "totalEntitlement": 21,
+      "minDays": 1,
+      "maxDays": 15,
+      "advanceNoticeDays": 7,
+      "requiresApproval": true,
+      "approvalLevel": "manager",
+      "carryForward": true,
+      "maxCarryForwardDays": 5,
+      "encashable": true,
+      "minEncashmentDays": 5,
+      "documentsRequired": false,
+      "applicableAfterMonths": 0,
+      "proRataForNewJoiners": true,
+      "restrictedDuringProbation": false
+    },
+    "sick": {
+      "displayName": "Sick Leave",
+      "totalEntitlement": 12,
+      "minDays": 1,
+      "maxDays": 7,
+      "advanceNoticeDays": 0,
+      "requiresApproval": true,
+      "approvalLevel": "manager",
+      "carryForward": false,
+      "documentsRequired": false,
+      "documentsRequiredAfterDays": 2,
+      "documentType": "Medical Certificate",
+      "applicableAfterMonths": 0,
+      "proRataForNewJoiners": false,
+      "restrictedDuringProbation": false,
+      "consecutiveDayLimit": 7,
+      "notes": "Medical certificate required for leaves exceeding 2 consecutive days"
+    },
+    "casual": {
+      "displayName": "Casual Leave",
+      "totalEntitlement": 7,
+      "minDays": 0.5,
+      "maxDays": 3,
+      "advanceNoticeDays": 1,
+      "requiresApproval": true,
+      "approvalLevel": "manager",
+      "carryForward": false,
+      "documentsRequired": false,
+      "applicableAfterMonths": 0,
+      "proRataForNewJoiners": true,
+      "halfDayAllowed": true,
+      "maxPerMonth": 2,
+      "restrictedDuringProbation": false,
+      "cannotClubWithOtherLeave": true
+    },
+    "maternity": {
+      "displayName": "Maternity Leave",
+      "totalEntitlement": 182,
+      "minDays": 30,
+      "maxDays": 182,
+      "advanceNoticeDays": 30,
+      "requiresApproval": true,
+      "approvalLevel": "hr",
+      "carryForward": false,
+      "documentsRequired": true,
+      "documentType": "Medical Certificate, Expected Delivery Date",
+      "applicableAfterMonths": 12,
+      "restrictedDuringProbation": true,
+      "paid": true,
+      "maxOccurrences": 2
+    },
+    "paternity": {
+      "displayName": "Paternity Leave",
+      "totalEntitlement": 15,
+      "minDays": 5,
+      "maxDays": 15,
+      "advanceNoticeDays": 15,
+      "requiresApproval": true,
+      "approvalLevel": "hr",
+      "carryForward": false,
+      "documentsRequired": true,
+      "documentType": "Birth Certificate",
+      "applicableAfterMonths": 6,
+      "restrictedDuringProbation": true,
+      "paid": true
+    },
+    "bereavement": {
+      "displayName": "Bereavement Leave",
+      "totalEntitlement": 5,
+      "minDays": 1,
+      "maxDays": 5,
+      "advanceNoticeDays": 0,
+      "requiresApproval": true,
+      "approvalLevel": "manager",
+      "carryForward": false,
+      "documentsRequired": true,
+      "documentType": "Death Certificate or Announcement",
+      "applicableAfterMonths": 0,
+      "restrictedDuringProbation": false,
+      "immediateFamily": ["spouse", "child", "parent", "sibling", "grandparent"],
+      "paid": true
+    },
+    "unpaid": {
+      "displayName": "Leave Without Pay (LWP)",
+      "totalEntitlement": 30,
+      "minDays": 1,
+      "maxDays": 30,
+      "advanceNoticeDays": 3,
+      "requiresApproval": true,
+      "approvalLevel": "hr",
+      "carryForward": false,
+      "documentsRequired": false,
+      "paid": false,
+      "affectsSalary": true,
+      "notes": "Deducted on per-day basis from monthly salary"
+    },
+    "compensatory": {
+      "displayName": "Compensatory Off",
+      "totalEntitlement": 0,
+      "minDays": 0.5,
+      "maxDays": 1,
+      "advanceNoticeDays": 1,
+      "requiresApproval": true,
+      "approvalLevel": "manager",
+      "carryForward": false,
+      "expiryDays": 30,
+      "halfDayAllowed": true,
+      "notes": "Must be availed within 30 days of earning"
+    }
+  },
+
+  "attendancePolicies": {
+    "workingHours": {
+      "standard": 8,
+      "minimumForFullDay": 6,
+      "minimumForHalfDay": 4,
+      "flexiTimeWindowMinutes": 30,
+      "maxOvertimeHoursPerDay": 4,
+      "maxOvertimeHoursPerMonth": 48
+    },
+    "shifts": {
+      "general": {"start": "09:00", "end": "18:00", "breakMinutes": 60},
+      "morning": {"start": "06:00", "end": "14:00", "breakMinutes": 30},
+      "evening": {"start": "14:00", "end": "22:00", "breakMinutes": 30},
+      "night": {"start": "22:00", "end": "06:00", "breakMinutes": 30}
+    },
+    "lateArrival": {
+      "graceMinutes": 15,
+      "warningAfterCount": 3,
+      "deductionAfterCount": 5,
+      "deductionType": "half_day_leave",
+      "monthlyResetDay": 1
+    },
+    "regularization": {
+      "maxAgeForRegularizationDays": 30,
+      "maxRegularizationsPerMonth": 3,
+      "requiresApproval": true,
+      "approvalLevel": "manager"
+    }
+  },
+
+  "payrollPolicies": {
+    "payDay": 28,
+    "payPeriod": "monthly",
+    "currency": "INR",
+    "components": {
+      "basic": {"type": "earning", "percentage": 50, "of": "CTC", "taxable": true},
+      "hra": {"type": "earning", "percentage": 40, "of": "basic", "taxable": "conditional"},
+      "conveyance": {"type": "earning", "fixed": 1600, "taxable": false, "exemptLimit": 1600},
+      "specialAllowance": {"type": "earning", "calculated": "CTC - basic - hra - conveyance - pf_employer", "taxable": true},
+      "providentFund": {"type": "deduction", "percentage": 12, "of": "basic", "ceiling": 15000, "taxable": false},
+      "professionalTax": {"type": "deduction", "stateWise": true, "maxPerMonth": 200},
+      "incomeTax": {"type": "deduction", "calculationMethod": "slab", "regime": "new"}
+    },
+    "overtimeRate": 1.5,
+    "lwpDeuctionBasis": "calendar_days"
+  },
+
+  "generalPolicies": {
+    "probationMonths": 6,
+    "noticePeriodMonths": 2,
+    "weeklyOffDays": ["Saturday", "Sunday"],
+    "maxFileUploadSizeMB": 10,
+    "allowedFileExtensions": [".pdf", ".doc", ".docx", ".jpg", ".jpeg", ".png", ".xlsx", ".xls", ".csv"],
+    "dateFormat": "MM/DD/YYYY",
+    "timeFormat": "HH:mm",
+    "timezone": "Asia/Kolkata",
+    "fiscalYearStart": "04-01",
+    "fiscalYearEnd": "03-31"
+  }
+}

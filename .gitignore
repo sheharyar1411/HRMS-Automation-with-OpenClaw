@@ -1,0 +1,49 @@
+# Credentials — NEVER commit these
+.env
+.env.example
+.env.local
+.env.gpg
+*.gpg
+
+# Logs contain sensitive audit data
+logs/
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.gemini/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+*.egg-info/
+
+# Node.js (if tooling is added)
+node_modules/
+package-lock.json
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Temporary
+*.tmp
+*.bak
+*.orig
+
+
+docs
+

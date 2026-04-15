@@ -1,0 +1,120 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "hrms-payroll-schema",
+  "title": "HRMS Payroll Processing Data",
+  "description": "Validates payroll data for processing in the HRMS portal",
+  "type": "object",
+  "required": [
+    "employeeId",
+    "payPeriod"
+  ],
+  "properties": {
+    "employeeId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Employee ID"
+    },
+    "payPeriod": {
+      "type": "string",
+      "pattern": "^(0[1-9]|1[0-2])-(19|20)\\d{2}$",
+      "description": "Pay period in MM-YYYY format"
+    },
+    "basicSalary": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10000000,
+      "description": "Basic salary component"
+    },
+    "hra": {
+      "type": "number",
+      "minimum": 0,
+      "description": "House Rent Allowance"
+    },
+    "conveyanceAllowance": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Conveyance / Transport allowance"
+    },
+    "specialAllowance": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Special allowance component"
+    },
+    "overtimePay": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Overtime payment"
+    },
+    "bonus": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Bonus payment"
+    },
+    "otherEarnings": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Any other earnings"
+    },
+    "providentFund": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Provident Fund deduction (employee contribution)"
+    },
+    "professionalTax": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 2500,
+      "description": "Professional tax deduction (state-specific, max ₹2500/month)"
+    },
+    "incomeTax": {
+      "type": "number",
+      "minimum": 0,
+      "description": "TDS / Income tax deduction"
+    },
+    "healthInsurance": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Health insurance premium deduction"
+    },
+    "loanDeduction": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Loan EMI deduction"
+    },
+    "otherDeductions": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Any other deductions"
+    },
+    "workingDays": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 31,
+      "description": "Number of working days in the pay period"
+    },
+    "daysWorked": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 31,
+      "description": "Actual days worked (can be fractional for half-days)"
+    },
+    "lwpDays": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 31,
+      "description": "Leave Without Pay days"
+    },
+    "overtimeHours": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Total overtime hours in the period"
+    },
+    "remarks": {
+      "type": "string",
+      "maxLength": 500,
+      "description": "Any remarks or notes for this payroll entry"
+    }
+  },
+  "additionalProperties": false
+}

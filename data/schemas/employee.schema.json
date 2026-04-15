@@ -1,0 +1,191 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "hrms-employee-schema",
+  "title": "HRMS Employee Onboarding Data",
+  "description": "Validates employee data for onboarding in the HRMS portal",
+  "type": "object",
+  "required": [
+    "firstName",
+    "lastName",
+    "email",
+    "dateOfBirth",
+    "department",
+    "designation",
+    "joiningDate"
+  ],
+  "properties": {
+    "firstName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 50,
+      "pattern": "^[a-zA-Z\\s'-]+$",
+      "description": "Employee's first name (letters, spaces, hyphens, apostrophes only)"
+    },
+    "lastName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 50,
+      "pattern": "^[a-zA-Z\\s'-]+$",
+      "description": "Employee's last name"
+    },
+    "middleName": {
+      "type": "string",
+      "maxLength": 50,
+      "pattern": "^[a-zA-Z\\s'-]*$"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "maxLength": 100,
+      "description": "Must be a valid company or personal email address"
+    },
+    "phone": {
+      "type": "string",
+      "pattern": "^\\+?[0-9\\s\\-()]{7,20}$",
+      "description": "Phone number with optional country code"
+    },
+    "dateOfBirth": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of birth in YYYY-MM-DD format. Must be at least 18 years ago."
+    },
+    "gender": {
+      "type": "string",
+      "enum": ["Male", "Female", "Other", "Prefer not to say"]
+    },
+    "maritalStatus": {
+      "type": "string",
+      "enum": ["Single", "Married", "Divorced", "Widowed"]
+    },
+    "nationality": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "address": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 500
+    },
+    "city": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "state": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "zipCode": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9\\s-]{3,10}$"
+    },
+    "country": {
+      "type": "string",
+      "maxLength": 50,
+      "default": "India"
+    },
+    "employeeId": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,5}[0-9]{3,6}$",
+      "description": "Employee ID format: 2-5 uppercase letters followed by 3-6 digits (e.g., EMP001)"
+    },
+    "department": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "description": "Department name or ID"
+    },
+    "designation": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "description": "Job title / designation"
+    },
+    "joiningDate": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of joining in YYYY-MM-DD format. Cannot be more than 90 days in the past or 60 days in the future."
+    },
+    "reportingTo": {
+      "type": "string",
+      "description": "Manager employee ID or name"
+    },
+    "employeeType": {
+      "type": "string",
+      "enum": ["Full-time", "Part-time", "Contract", "Intern", "Consultant"],
+      "default": "Full-time"
+    },
+    "probationPeriod": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 12,
+      "default": 6,
+      "description": "Probation period in months"
+    },
+    "branch": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "salary": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100000000,
+      "description": "Annual CTC or monthly salary (as per company convention)"
+    },
+    "bankAccount": {
+      "type": "string",
+      "pattern": "^[0-9]{9,18}$",
+      "description": "Bank account number (9-18 digits)"
+    },
+    "bankName": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "ifscCode": {
+      "type": "string",
+      "pattern": "^[A-Z]{4}0[A-Z0-9]{6}$",
+      "description": "IFSC code format: 4 letters, 0, 6 alphanumeric characters"
+    },
+    "panNumber": {
+      "type": "string",
+      "pattern": "^[A-Z]{5}[0-9]{4}[A-Z]$",
+      "description": "PAN format: 5 uppercase letters, 4 digits, 1 uppercase letter"
+    },
+    "taxId": {
+      "type": "string",
+      "maxLength": 20
+    },
+    "emergencyContactName": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "emergencyContactPhone": {
+      "type": "string",
+      "pattern": "^\\+?[0-9\\s\\-()]{7,20}$"
+    },
+    "emergencyContactRelation": {
+      "type": "string",
+      "enum": ["Spouse", "Parent", "Sibling", "Child", "Friend", "Other"]
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "filename"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["resume", "idProof", "addressProof", "photo", "educationCert", "experienceLetter", "other"]
+          },
+          "filename": {
+            "type": "string",
+            "maxLength": 255
+          },
+          "filePath": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

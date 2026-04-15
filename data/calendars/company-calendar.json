@@ -1,0 +1,90 @@
+{
+  "year": 2025,
+  "timezone": "Asia/Kolkata",
+  "lastUpdated": "2025-01-01",
+
+  "holidays": {
+    "2025-01-01": {"name": "New Year's Day", "type": "public"},
+    "2025-01-14": {"name": "Makar Sankranti / Pongal", "type": "public"},
+    "2025-01-26": {"name": "Republic Day", "type": "national"},
+    "2025-03-14": {"name": "Holi", "type": "public"},
+    "2025-03-31": {"name": "Eid ul-Fitr", "type": "public"},
+    "2025-04-06": {"name": "Ram Navami", "type": "public"},
+    "2025-04-10": {"name": "Mahavir Jayanti", "type": "public"},
+    "2025-04-14": {"name": "Ambedkar Jayanti", "type": "national"},
+    "2025-04-18": {"name": "Good Friday", "type": "public"},
+    "2025-05-01": {"name": "May Day / Labour Day", "type": "public"},
+    "2025-05-12": {"name": "Buddha Purnima", "type": "public"},
+    "2025-06-07": {"name": "Eid ul-Adha", "type": "public"},
+    "2025-07-06": {"name": "Muharram", "type": "public"},
+    "2025-08-15": {"name": "Independence Day", "type": "national"},
+    "2025-08-16": {"name": "Janmashtami", "type": "public"},
+    "2025-09-05": {"name": "Milad un-Nabi", "type": "public"},
+    "2025-10-02": {"name": "Gandhi Jayanti / Dussehra", "type": "national"},
+    "2025-10-20": {"name": "Diwali", "type": "public"},
+    "2025-10-21": {"name": "Diwali (Day 2)", "type": "company"},
+    "2025-10-22": {"name": "Diwali (Day 3)", "type": "company"},
+    "2025-11-05": {"name": "Guru Nanak Jayanti", "type": "public"},
+    "2025-12-25": {"name": "Christmas Day", "type": "public"}
+  },
+
+  "blackoutDates": [
+    "2025-03-28",
+    "2025-03-29",
+    "2025-03-30",
+    "2025-03-31",
+    "2025-09-26",
+    "2025-09-27",
+    "2025-09-28",
+    "2025-09-29",
+    "2025-09-30"
+  ],
+
+  "blackoutPeriods": [
+    {
+      "startDate": "2025-03-28",
+      "endDate": "2025-03-31",
+      "reason": "Fiscal year-end closing — all departments required",
+      "affectedDepartments": ["all"]
+    },
+    {
+      "startDate": "2025-09-26",
+      "endDate": "2025-09-30",
+      "reason": "Half-year audit and compliance review",
+      "affectedDepartments": ["finance", "hr", "compliance"]
+    }
+  ],
+
+  "companyEvents": [
+    {
+      "date": "2025-01-15",
+      "name": "Annual Company Town Hall",
+      "mandatory": true
+    },
+    {
+      "date": "2025-04-01",
+      "name": "New Fiscal Year Kickoff",
+      "mandatory": true
+    },
+    {
+      "date": "2025-07-18",
+      "name": "Mid-Year Review",
+      "mandatory": false
+    },
+    {
+      "date": "2025-12-20",
+      "name": "Year-End Celebration",
+      "mandatory": false
+    }
+  ],
+
+  "weeklyOff": ["Saturday", "Sunday"],
+
+  "specialWorkingDays": [
+    {
+      "date": "2025-02-01",
+      "reason": "Budget Day — Finance team working Saturday",
+      "affectedDepartments": ["finance"]
+    }
+  ]
+}

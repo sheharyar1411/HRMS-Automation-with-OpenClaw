@@ -1,0 +1,242 @@
+{
+  "auth": {
+    "loginUrl": "/Account/Login",
+    "logoutUrl": "/Account/LogOff",
+    "usernameField": "#Username",
+    "passwordField": "#Password",
+    "companyCodeField": "#CompanyCode, input[name='CompanyCode'], #company-code",
+    "submitButton": "#LoginButton, input[type='submit'][value='Log in'], .btn-login",
+    "rememberMeCheckbox": "#RememberMe",
+    "errorMessage": ".validation-summary-errors, .field-validation-error, #login-error",
+    "sessionExpiredIndicator": ".session-expired, #SessionExpired, .timeout-warning",
+    "captchaContainer": "#captcha-container, .g-recaptcha, .captcha-wrapper",
+    "dashboardIndicator": "#dashboard, .dashboard-container, #main-content",
+    "welcomeMessage": ".welcome-header, #welcome-msg, .user-greeting",
+    "loginPageTitle": "Log in",
+    "loginUrlPatterns": [
+      "/Account/Login",
+      "/Login",
+      "/Auth/Login"
+    ]
+  },
+
+  "navigation": {
+    "mainMenu": "#main-nav, .navbar-nav, #sidebar-menu",
+    "employeeMenu": "a[href*='Employee'], #menu-employee, .nav-employee",
+    "leaveMenu": "a[href*='Leave'], #menu-leave, .nav-leave",
+    "payrollMenu": "a[href*='Payroll'], #menu-payroll, .nav-payroll",
+    "attendanceMenu": "a[href*='Attendance'], #menu-attendance, .nav-attendance",
+    "reportsMenu": "a[href*='Report'], #menu-reports, .nav-reports",
+    "settingsMenu": "a[href*='Setting'], #menu-settings, .nav-settings",
+    "breadcrumb": ".breadcrumb, #breadcrumb-trail",
+    "loadingIndicator": ".loading, #spinner, .ajax-loader, #ajaxLoader"
+  },
+
+  "onboarding": {
+    "formUrl": "/Employee/Create",
+    "listUrl": "/Employee/Index",
+    "editUrlPattern": "/Employee/Edit/{id}",
+    "detailUrlPattern": "/Employee/Details/{id}",
+
+    "fields": {
+      "firstName": "#FirstName, input[name='FirstName']",
+      "lastName": "#LastName, input[name='LastName']",
+      "email": "#Email, input[name='Email']",
+      "phone": "#Phone, input[name='Phone'], #ContactNumber",
+      "dateOfBirth": "#DateOfBirth, input[name='DateOfBirth']",
+      "gender": "#Gender, select[name='Gender']",
+      "maritalStatus": "#MaritalStatus, select[name='MaritalStatus']",
+      "nationality": "#Nationality, select[name='Nationality']",
+      "address": "#Address, textarea[name='Address']",
+      "city": "#City, input[name='City']",
+      "state": "#State, select[name='State'], input[name='State']",
+      "zipCode": "#ZipCode, input[name='ZipCode'], #PostalCode",
+      "country": "#Country, select[name='Country']",
+
+      "employeeId": "#EmployeeId, input[name='EmployeeId'], #EmpCode",
+      "department": "#Department, select[name='DepartmentId'], #DepartmentId",
+      "designation": "#Designation, select[name='DesignationId'], #DesignationId",
+      "joiningDate": "#JoiningDate, input[name='JoiningDate'], #DateOfJoining",
+      "reportingTo": "#ReportingTo, select[name='ReportingManagerId'], #ManagerId",
+      "employeeType": "#EmployeeType, select[name='EmployeeType']",
+      "probation": "#ProbationPeriod, select[name='ProbationMonths']",
+      "branch": "#Branch, select[name='BranchId']",
+
+      "salary": "#BasicSalary, input[name='BasicSalary'], #CTC",
+      "bankAccount": "#BankAccountNumber, input[name='BankAccount']",
+      "bankName": "#BankName, input[name='BankName'], select[name='BankId']",
+      "ifscCode": "#IFSCCode, input[name='IFSCCode']",
+      "panNumber": "#PAN, input[name='PAN'], #PANNumber",
+      "taxId": "#TaxId, input[name='TaxId'], #TIN"
+    },
+
+    "fileUpload": {
+      "resumeUpload": "#ResumeUpload, input[name='Resume'][type='file']",
+      "idProofUpload": "#IdProof, input[name='IdProof'][type='file']",
+      "addressProofUpload": "#AddressProof, input[name='AddressProof'][type='file']",
+      "photoUpload": "#Photo, input[name='Photo'][type='file']",
+      "educationCertUpload": "#EduCert, input[name='EducationCertificate'][type='file']"
+    },
+
+    "buttons": {
+      "submit": "#btnSave, input[type='submit'][value='Save'], .btn-save, #btnSubmit",
+      "cancel": "#btnCancel, .btn-cancel, a[href*='Index']",
+      "reset": "input[type='reset'], .btn-reset"
+    },
+
+    "confirmation": {
+      "successMessage": ".alert-success, .success-message, #notification-success",
+      "referenceNumber": "#refNumber, .reference-id, .confirmation-code",
+      "employeeIdGenerated": "#generatedEmpId, .emp-id-display"
+    }
+  },
+
+  "leave": {
+    "applicationUrl": "/Leave/Apply",
+    "approvalUrl": "/Leave/PendingApprovals",
+    "balanceUrl": "/Leave/Balance",
+    "historyUrl": "/Leave/History",
+    "calendarUrl": "/Leave/Calendar",
+
+    "fields": {
+      "employeeId": "#EmployeeId, select[name='EmployeeId']",
+      "leaveType": "#LeaveType, select[name='LeaveTypeId']",
+      "startDate": "#FromDate, input[name='FromDate'], #StartDate",
+      "endDate": "#ToDate, input[name='ToDate'], #EndDate",
+      "halfDay": "#HalfDay, input[name='IsHalfDay'][type='checkbox']",
+      "halfDayType": "#HalfDayType, select[name='HalfDayType']",
+      "reason": "#Reason, textarea[name='Reason']",
+      "contactNumber": "#EmergencyContact, input[name='ContactDuringLeave']",
+      "handoverTo": "#HandoverTo, select[name='HandoverPersonId']",
+      "attachments": "#Attachment, input[name='Attachment'][type='file']"
+    },
+
+    "buttons": {
+      "submit": "#btnApply, input[type='submit'][value='Apply'], .btn-apply",
+      "approve": "#btnApprove, .btn-approve, input[value='Approve']",
+      "reject": "#btnReject, .btn-reject, input[value='Reject']",
+      "cancel": "#btnCancel, .btn-cancel"
+    },
+
+    "pendingList": "#pendingLeaves, .leave-pending-list, table.leave-requests tbody",
+    "balanceTable": "#leaveBalance, .balance-table, table.leave-balance",
+
+    "confirmation": {
+      "successMessage": ".alert-success, .success-message",
+      "referenceNumber": "#leaveRefNo, .leave-reference",
+      "balanceUpdate": "#updatedBalance, .balance-remaining"
+    }
+  },
+
+  "payroll": {
+    "processingUrl": "/Payroll/Process",
+    "payslipUrl": "/Payroll/PaySlip",
+    "summaryUrl": "/Payroll/Summary",
+    "reportsUrl": "/Payroll/Reports",
+
+    "fields": {
+      "payPeriod": "#PayPeriod, select[name='PayPeriodId'], #MonthYear",
+      "employeeId": "#EmployeeId, select[name='EmployeeId']",
+      "department": "#Department, select[name='DepartmentId']",
+      "basicSalary": "#BasicSalary, input[name='BasicSalary']",
+      "hra": "#HRA, input[name='HRA']",
+      "conveyance": "#Conveyance, input[name='ConveyanceAllowance']",
+      "specialAllowance": "#SpecialAllowance, input[name='SpecialAllowance']",
+      "overtime": "#Overtime, input[name='OvertimePay']",
+      "bonus": "#Bonus, input[name='Bonus']",
+      "otherEarnings": "#OtherEarnings, input[name='OtherEarnings']",
+      "providentFund": "#PF, input[name='ProvidentFund']",
+      "professionalTax": "#ProfTax, input[name='ProfessionalTax']",
+      "incomeTax": "#TDS, input[name='IncomeTax'], #IncomeTax",
+      "insurance": "#Insurance, input[name='HealthInsurance']",
+      "loanRepayment": "#Loan, input[name='LoanDeduction']",
+      "otherDeductions": "#OtherDeductions, input[name='OtherDeductions']",
+      "grossSalary": "#GrossSalary, .gross-salary, #TotalEarnings",
+      "totalDeductions": "#TotalDeductions, .total-deductions",
+      "netSalary": "#NetSalary, .net-salary, #NetPay"
+    },
+
+    "buttons": {
+      "calculate": "#btnCalculate, .btn-calculate",
+      "process": "#btnProcess, input[type='submit'][value='Process'], .btn-process",
+      "generatePayslip": "#btnPayslip, .btn-payslip",
+      "exportReport": "#btnExport, .btn-export"
+    },
+
+    "confirmation": {
+      "successMessage": ".alert-success, .payroll-success",
+      "transactionId": "#transactionId, .payroll-ref",
+      "payslipLink": "a.download-payslip, #payslipDownload"
+    }
+  },
+
+  "attendance": {
+    "entryUrl": "/Attendance/Mark",
+    "viewUrl": "/Attendance/View",
+    "bulkUploadUrl": "/Attendance/BulkUpload",
+    "regularizationUrl": "/Attendance/Regularize",
+    "reportsUrl": "/Attendance/Reports",
+
+    "fields": {
+      "employeeId": "#EmployeeId, select[name='EmployeeId']",
+      "date": "#AttendanceDate, input[name='Date']",
+      "checkIn": "#CheckIn, input[name='CheckInTime']",
+      "checkOut": "#CheckOut, input[name='CheckOutTime']",
+      "status": "#Status, select[name='AttendanceStatus']",
+      "shiftType": "#Shift, select[name='ShiftId']",
+      "overtimeHrs": "#OvertimeHours, input[name='OvertimeHours']",
+      "remarks": "#Remarks, textarea[name='Remarks']"
+    },
+
+    "bulkUpload": {
+      "fileInput": "#BulkFile, input[name='AttendanceFile'][type='file']",
+      "templateDownload": "#downloadTemplate, a.download-template",
+      "uploadButton": "#btnUpload, .btn-upload",
+      "resultTable": "#uploadResults, .upload-result-table"
+    },
+
+    "regularization": {
+      "requestDate": "#RegDate, input[name='RegularizationDate']",
+      "originalCheckIn": "#OrigCheckIn, .original-checkin",
+      "originalCheckOut": "#OrigCheckOut, .original-checkout",
+      "correctedCheckIn": "#CorrCheckIn, input[name='CorrectedCheckIn']",
+      "correctedCheckOut": "#CorrCheckOut, input[name='CorrectedCheckOut']",
+      "reason": "#RegReason, select[name='RegularizationReason']",
+      "comments": "#RegComments, textarea[name='RegComments']"
+    },
+
+    "buttons": {
+      "submit": "#btnMark, input[type='submit'][value='Mark'], .btn-mark",
+      "regularize": "#btnRegularize, .btn-regularize",
+      "export": "#btnExport, .btn-export-attendance"
+    },
+
+    "confirmation": {
+      "successMessage": ".alert-success, .attendance-success",
+      "totalHours": "#totalHours, .total-work-hours"
+    }
+  },
+
+  "common": {
+    "confirmDialog": ".modal.confirmation, #confirmModal, .ui-dialog",
+    "confirmYes": "#btnConfirmYes, .btn-confirm-yes, .modal .btn-primary",
+    "confirmNo": "#btnConfirmNo, .btn-confirm-no, .modal .btn-secondary",
+    "alertDismiss": ".alert .close, .alert-dismissible .btn-close",
+    "pagination": {
+      "next": ".pagination .next a, #pager-next",
+      "prev": ".pagination .prev a, #pager-prev",
+      "pageNumber": ".pagination li a",
+      "pageInfo": ".page-info, .pager-info"
+    },
+    "table": {
+      "dataTable": "table.table, .data-table, #gridView",
+      "rows": "table tbody tr",
+      "noData": ".no-data, .empty-table, td[colspan]"
+    },
+    "aspnetValidation": {
+      "validationSummary": ".validation-summary-errors",
+      "fieldError": ".field-validation-error",
+      "inputError": ".input-validation-error"
+    }
+  }
+}
